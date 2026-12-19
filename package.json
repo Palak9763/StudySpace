@@ -1,0 +1,1 @@
+{"type":"module","scripts":{"dev":"node dev.js","build":"python build.py"}}
