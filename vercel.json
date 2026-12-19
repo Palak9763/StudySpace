@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "buildCommand": "node --check src/app.js && node --check api/room.js",
+  "outputDirectory": "src",
+  "rewrites": [{"source": "/room", "destination": "/api/room"}]
+}
